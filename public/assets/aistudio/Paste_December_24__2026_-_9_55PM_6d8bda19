@@ -1,0 +1,1001 @@
+# QUICKORA – COMPLETE MASTER DEVELOPMENT PROMPT
+## All-in-One Utility & Daily Tools Android Application
+
+You are an expert Android architect, senior Kotlin developer, UI/UX designer, Firebase engineer, security specialist, and mobile app product developer.
+
+Your task is to PLAN, DESIGN, BUILD, TEST, AND COMPLETE a professional, production-ready native Android application named **QUICKORA**.
+
+Do not create just a UI prototype or a non-functional demo. Build a real Android application with working tools, correct processing logic, reliable navigation, proper error handling, and monetization integration.
+
+# 1. OFFICIAL APP IDENTITY
+
+App Name: Quickora
+
+Tagline: Everyday Tools. One Quick App.
+
+App Category: Tools / Productivity
+
+Platform: Native Android
+
+Target Audience: Global users, with special focus on India.
+
+Default Language: English
+
+Additional Languages:
+- Hindi
+- Spanish
+- French
+- German
+- Portuguese
+- Arabic
+
+Application ID / Package Name:
+com.quickora.app
+
+Use this package name unless it conflicts with an existing project or platform requirement. Do not change it without informing me.
+
+Brand personality:
+- Modern
+- Fast
+- Trustworthy
+- Minimal
+- Professional
+- Easy for beginners
+- Suitable for international audiences
+
+Generate an original, professional Quickora app logo using AI.
+
+IMPORTANT LOGO REQUIREMENTS:
+1. Do not ask me to upload a logo.
+2. Generate the logo concept and visual assets yourself.
+3. Create a recognizable icon based on the letter Q combined with a subtle utility/tool or speed concept.
+4. Use a clean geometric design with a premium blue, cyan, and violet color palette.
+5. Keep the logo readable at small launcher-icon sizes.
+6. Generate and integrate the app launcher icon.
+7. Use the logo on the splash screen, onboarding, dashboard, login screen, and settings screen.
+8. Generate a consistent app branding system.
+9. Do not use copyrighted third-party logos or copied branding.
+10. Ensure that no temporary logo or placeholder remains in the final app.
+
+# 2. TECHNICAL ARCHITECTURE
+
+Build a native Android application using:
+
+- Kotlin
+- Jetpack Compose
+- Material 3
+- MVVM Architecture
+- Kotlin Coroutines and Flow
+- Navigation Compose
+- Repository Pattern
+- Dependency Injection where appropriate
+- Android Storage Access Framework
+- Android Sharesheet
+- Room Database for local history and preferences where useful
+- DataStore for app settings
+- Firebase Authentication
+- Cloud Firestore
+- Firebase App Check
+- Firebase AI Logic only for optional AI-powered features
+- Google Mobile Ads SDK for AdMob
+- Google Play Billing Library for subscriptions
+
+Use stable, compatible dependencies.
+
+Do not expose private API keys, service account credentials, or secrets inside the Android application.
+
+Use a modular architecture. Keep UI, business logic, file processing, data, and monetization layers separate.
+
+The app should support Android 8.0 and above wherever library compatibility allows. Use modern Android target SDK requirements applicable at release time.
+
+Optimize the app for low-end Android devices, limited RAM, and slower internet connections.
+
+# 3. DESIGN SYSTEM AND USER EXPERIENCE
+
+Create a premium, polished and easy-to-use interface.
+
+Design direction:
+- Modern Material 3
+- Rounded cards
+- Clean typography
+- Subtle shadows
+- Consistent iconography
+- Smooth but lightweight animations
+- Proper spacing
+- Clear tool categories
+- Responsive layouts
+- Light and dark themes
+
+Suggested brand colors:
+- Primary: Deep Blue
+- Secondary: Cyan
+- Accent: Violet
+- Background: Light neutral / dark navy
+- Use accessible contrast and readable text.
+
+Create the following screens:
+
+1. Splash Screen
+2. Onboarding Screens
+3. Home Dashboard
+4. All Tools Screen
+5. Tool Category Screen
+6. Individual Tool Screens
+7. Search Tools Screen
+8. Favorites Screen
+9. Recent Activity Screen
+10. File History Screen
+11. Premium Subscription Screen
+12. User Profile Screen
+13. Settings Screen
+14. Language Selection Screen
+15. Help and Feedback Screen
+16. Privacy Policy Screen
+17. Terms and Conditions Screen
+18. About Quickora Screen
+
+HOME DASHBOARD:
+
+The dashboard must include:
+- Quickora logo and app name
+- Search bar: "Search any tool..."
+- Premium upgrade entry
+- Frequently Used Tools
+- PDF & Document category
+- Image & Photo category
+- Calculators category
+- File Tools category
+- Daily Utilities category
+- AI Tools category
+- Recent Tools
+- Favorites
+- Bottom navigation
+
+Bottom navigation:
+- Home
+- All Tools
+- Favorites
+- History
+- Profile
+
+Add a clean grid of tool cards with individual icons and short descriptions.
+
+SEARCH:
+- Search tools by name and keyword.
+- Search results should update quickly.
+- Show relevant categories.
+- Display a useful empty state if no tool is found.
+
+FAVORITES:
+- Allow users to mark tools as favorites.
+- Save favorite selections locally.
+- Sync favorites for signed-in users if Firebase is enabled.
+
+HISTORY:
+- Display recently used tools.
+- Show processing status and date.
+- Provide clear history and delete individual entries.
+- Do not store sensitive document contents unnecessarily.
+
+# 4. COMPLETE TOOL CATEGORIES AND FEATURES
+
+Implement all the tools below as real working features.
+
+Every tool must have:
+- Its own dedicated screen.
+- Clear instructions.
+- Correct input fields.
+- File picker when required.
+- Validation.
+- Progress indicator for long operations.
+- Success and error states.
+- Preview where applicable.
+- Save or download.
+- Share.
+- Copy where applicable.
+- Reset or clear.
+- Appropriate upgrade option for premium-only limits.
+
+Never create dead buttons or fake processing.
+
+## CATEGORY A: PDF & DOCUMENT TOOLS
+
+Implement:
+
+1. PDF Merger
+2. PDF Splitter
+3. PDF Compressor
+4. PDF to Image Converter
+5. Image to PDF Converter
+6. PDF Page Reorder
+7. PDF Page Rotator
+8. PDF Password Protection
+9. PDF Password Unlocking for files the user owns or is authorized to access
+10. PDF Metadata Viewer
+11. PDF Text Extractor
+12. PDF to Word Converter
+13. Word to PDF Converter
+14. Document Scanner
+15. OCR – Image/PDF Text Recognition
+16. Document Format Converter
+17. Batch PDF Processing
+18. PDF Page Deletion
+19. PDF Watermark Tool
+20. PDF Reader and Preview
+
+PDF REQUIREMENTS:
+- Support multiple PDF selection where appropriate.
+- Preserve original files.
+- Never overwrite the source file without user consent.
+- Show page count and file size.
+- Provide page thumbnails for page-based operations.
+- Use Android document picker.
+- Use reliable PDF processing libraries.
+- Clearly identify features that require external services or conversion engines.
+- Do not pretend that a conversion succeeded if formatting or content was not preserved.
+- Use a suitable OCR engine with appropriate language support.
+- Keep document processing local whenever possible.
+
+For PDF to Word conversion, use a reliable conversion method and clearly communicate any layout limitations.
+
+## CATEGORY B: IMAGE & PHOTO TOOLS
+
+Implement:
+
+1. Image Compressor
+2. Image Resizer
+3. JPG to PNG Converter
+4. PNG to JPG Converter
+5. WebP Converter
+6. Image Cropper
+7. Image Rotator
+8. Background Remover
+9. AI Image Enhancer
+10. Image Upscaler
+11. Image to Text OCR
+12. Image Watermark Tool
+13. Batch Image Converter
+14. Image Resolution Checker
+15. Passport Photo Resizer
+16. Background Generator
+
+IMAGE REQUIREMENTS:
+- Support JPG, JPEG, PNG and WebP.
+- Preserve aspect ratio when requested.
+- Allow custom width and height.
+- Allow quality selection for compression.
+- Show original and output size.
+- Show before/after preview.
+- Provide batch processing.
+- Handle large images without OutOfMemory crashes.
+- Use efficient bitmap decoding and appropriate downsampling.
+- Preserve transparency when converting to supported formats.
+- Warn users when an output format cannot preserve transparency.
+
+AI IMAGE FEATURES:
+- Use Firebase AI Logic or a secure backend where necessary.
+- Do not put raw Gemini API keys in the APK.
+- Show AI processing progress.
+- Add usage limits and credit tracking.
+- Provide a clear failure message if an AI model or service is unavailable.
+
+## CATEGORY C: CALCULATORS
+
+Implement:
+
+1. Basic Calculator
+2. Scientific Calculator
+3. Age Calculator
+4. Date Difference Calculator
+5. Percentage Calculator
+6. EMI Calculator
+7. GST Calculator
+8. Discount Calculator
+9. Loan Calculator
+10. Simple Interest Calculator
+11. Compound Interest Calculator
+12. Profit and Loss Calculator
+13. Salary Calculator
+14. Tip Calculator
+15. Split Bill Calculator
+
+CALCULATOR REQUIREMENTS:
+
+- Correct mathematical formulas.
+- Clear input labels.
+- Real-time calculation where suitable.
+- Input validation.
+- Reset button.
+- Copy result button.
+- Share result option.
+- Clear calculation history.
+- Support Indian number formatting where appropriate.
+- Avoid rounding errors in financial calculations.
+- Use suitable decimal precision and currency formatting.
+
+GST CALCULATOR:
+- GST rates: 0%, 5%, 12%, 18%, 28%.
+- Custom GST rate option.
+- Inclusive GST calculation.
+- Exclusive GST calculation.
+- CGST, SGST and IGST breakdown.
+- Show taxable value and final amount.
+- Clearly state that results are estimates for calculation purposes and users should verify applicable tax rules.
+
+EMI CALCULATOR:
+- Loan amount.
+- Annual interest rate.
+- Loan tenure.
+- Monthly EMI.
+- Total interest.
+- Total repayment.
+- Amortization schedule.
+- Copy and share result.
+
+## CATEGORY D: FILE & CONVERSION TOOLS
+
+Implement:
+
+1. File Format Inspector
+2. File Size Converter
+3. Image Format Converter
+4. PDF Converter
+5. Text File Converter
+6. CSV Viewer
+7. TXT to PDF
+8. JSON Formatter and Validator
+9. XML Formatter and Validator
+10. Base64 Encoder and Decoder
+11. ZIP File Creator
+12. ZIP File Extractor
+13. File Renamer
+14. File Organizer
+15. Duplicate File Finder
+16. File Sharing Helper
+
+FILE REQUIREMENTS:
+- Use Android Storage Access Framework.
+- Request access only when required.
+- Support user-selected files.
+- Do not silently scan private storage.
+- Show file name, type and size.
+- Provide a safe output location.
+- Never delete or modify original files without explicit user confirmation.
+- Handle unsupported formats honestly.
+- Do not upload private files to third-party services without clear consent.
+
+## CATEGORY E: STORAGE & DAILY UTILITIES
+
+Implement:
+
+1. Storage Usage Viewer
+2. Cache and Temporary File Cleanup Assistant
+3. Downloads Organizer
+4. Empty Folder Finder where Android permissions allow
+5. QR Code Generator
+6. QR Code Scanner
+7. Barcode Scanner
+8. Password Generator
+9. Stopwatch
+10. Countdown Timer
+11. World Clock
+12. Unit Converter
+13. Currency Converter
+14. Length Converter
+15. Weight Converter
+16. Temperature Converter
+17. Area Converter
+18. Volume Converter
+19. Speed Converter
+20. Time Zone Converter
+21. Internet Speed Test
+22. Notepad
+23. Text Counter
+24. Word Counter
+25. Random Number Generator
+
+IMPORTANT STORAGE CLEANER RULES:
+- Android does not allow ordinary applications to silently clean all other apps' private caches.
+- Do not claim to perform unrestricted device cleaning.
+- Build a safe storage assistant.
+- Show storage information available through supported Android APIs.
+- Identify temporary files only within app-controlled or user-authorized locations.
+- Allow users to select files before deletion.
+- Never delete personal photos, documents, downloads, or application data automatically.
+- Clearly explain permission limitations.
+
+INTERNET SPEED TEST:
+- Use a legitimate speed test endpoint or service.
+- Show download speed, upload speed, latency and test status.
+- Do not run hidden background tests.
+- Clearly disclose network usage.
+- Avoid presenting simulated results.
+
+CURRENCY CONVERTER:
+- Use a reliable exchange-rate data provider.
+- Display the last updated timestamp.
+- Provide offline last-known values if available.
+- Never show stale rates as live rates.
+
+## CATEGORY F: AI PRODUCTIVITY TOOLS
+
+Implement:
+
+1. AI Text Summarizer
+2. AI Grammar Corrector
+3. AI Text Rewriter
+4. AI Translator
+5. AI Email Writer
+6. AI Caption Generator
+7. AI Hashtag Generator
+8. AI Resume Helper
+9. AI Cover Letter Writer
+10. AI Document Assistant
+11. AI Notes Summarizer
+12. AI Study Assistant
+13. AI Quiz Generator
+14. AI Flashcard Generator
+15. AI Content Idea Generator
+
+AI REQUIREMENTS:
+- Use Firebase AI Logic for Android AI features.
+- Enforce Firebase App Check.
+- Do not expose API keys.
+- Provide input validation and character limits.
+- Show loading, success and failure states.
+- Add copy, share and regenerate buttons.
+- Add usage and credit limits.
+- Do not send files or text to AI services without user action and clear disclosure.
+- Provide graceful handling of network and model errors.
+
+# 5. OPTIONAL ADVANCED AI FEATURES
+
+Add these as separate modules, and do not allow them to compromise core app stability:
+
+1. AI Image Generator
+2. AI Background Generator
+3. AI Logo Concept Generator
+4. AI Thumbnail Concept Generator
+5. AI Image Understanding
+6. AI Document Q&A
+7. AI Language Learning Assistant
+
+These features may require cloud processing and paid AI usage.
+
+Implement them only through secure, supported integrations.
+
+Clearly label any feature that requires internet access or premium AI credits.
+
+# 6. FILE PROCESSING ENGINE
+
+Create a reusable file processing architecture.
+
+Required components:
+- FilePickerManager
+- FileValidator
+- FileMetadataReader
+- PdfProcessingManager
+- ImageProcessingManager
+- DocumentConversionManager
+- FileCompressionManager
+- FileExportManager
+- ProcessingQueue
+- ProcessingHistoryRepository
+
+Requirements:
+- Background processing for long tasks.
+- Progress updates.
+- Cancellation support where possible.
+- Temporary file management.
+- Cleanup after successful export or cancellation.
+- Handle low-memory conditions.
+- Handle unsupported and corrupted files.
+- Prevent duplicate processing.
+- Use streaming or chunked processing where practical.
+- Avoid loading unnecessarily large files fully into memory.
+- Preserve original files.
+
+For every conversion, validate the output before declaring success.
+
+# 7. ACCOUNT AND USER SYSTEM
+
+The app must support both guest users and registered users.
+
+GUEST MODE:
+- Users can use basic calculators.
+- Users can use supported offline tools.
+- Users can process files locally.
+- No forced login for basic utilities.
+
+ACCOUNT FEATURES:
+- Google Sign-In.
+- Firebase Authentication.
+- User profile.
+- Profile photo.
+- Display name.
+- Email.
+- Account settings.
+- Favorites sync.
+- Usage history sync where appropriate.
+- AI credit balance.
+- Subscription status.
+- Delete account.
+- Export eligible user data.
+
+Do not require unnecessary personal information.
+
+Use secure authentication flows and proper session management.
+
+# 8. FIREBASE BACKEND
+
+Use Firebase when a cloud account or sync feature is required.
+
+Services:
+- Firebase Authentication
+- Cloud Firestore
+- Firebase App Check
+- Firebase AI Logic
+
+Suggested Firestore collections:
+
+users
+user_preferences
+user_favorites
+user_history
+ai_usage
+ai_credits
+subscriptions
+app_config
+feedback
+notifications
+
+Example user data:
+- uid
+- displayName
+- email
+- photoUrl
+- createdAt
+- preferredLanguage
+- themePreference
+- subscriptionStatus
+
+SECURITY:
+- Each user must only access their own private data.
+- Create restrictive Firestore Security Rules.
+- Do not trust client-side subscription status.
+- Do not store passwords.
+- Do not expose admin credentials.
+- Validate all user input.
+- Use App Check for supported services.
+- Do not upload user files by default.
+- Make cloud storage an explicit opt-in feature if later required.
+
+Do not make Firebase mandatory for tools that can work locally.
+
+# 9. ADMOB MONETIZATION
+
+Integrate Google AdMob properly.
+
+Ad formats:
+1. Banner Ads
+2. Native Ads
+3. Rewarded Ads
+4. Interstitial Ads only where appropriate
+
+AD PLACEMENT:
+- Home dashboard: restrained banner or native ad placement.
+- Category pages: optional native placement.
+- Tool results: limited and non-intrusive placement.
+- Rewarded ad: optional reward such as extra AI credits.
+- Interstitial: only at natural transitions and with strict frequency limits.
+
+IMPORTANT:
+- Never show ads while a user is selecting a file.
+- Never show ads during PDF or image processing.
+- Never interrupt an active calculator.
+- Never cover important buttons or file content.
+- Do not encourage accidental clicks.
+- Do not display ads on every screen transition.
+- Respect user consent and applicable privacy requirements.
+- Use Google test ad unit IDs during development.
+- Replace test IDs only after creating real AdMob ad units.
+- Implement ad loading, failure and no-fill states.
+- Do not block app functionality when ads fail to load.
+
+# 10. QUICKORA PREMIUM SUBSCRIPTION
+
+Create a premium plan named:
+
+QUICKORA PRO
+
+Suggested initial pricing for evaluation:
+- Monthly: ₹99
+- Annual: ₹699
+
+These are proposed prices only. Keep product IDs and prices configurable. Final pricing must be configured and verified in Google Play Console.
+
+FREE PLAN:
+- Basic calculators.
+- Basic file utilities.
+- Limited AI usage.
+- Standard local processing.
+- Ads enabled.
+- Standard tool limits.
+
+QUICKORA PRO:
+- Ad-free experience.
+- Higher AI usage limits.
+- More AI credits.
+- Advanced AI tools.
+- Batch processing limits increased.
+- Premium templates.
+- Higher file-processing limits where technically supported.
+- Priority access to selected features.
+
+SUBSCRIPTION REQUIREMENTS:
+- Google Play Billing Library.
+- Monthly and yearly subscription products.
+- Purchase flow.
+- Purchase acknowledgement.
+- Restore purchases.
+- Subscription status verification.
+- Handle expired, cancelled and pending subscriptions.
+- Handle billing errors.
+- Handle app reinstall.
+- Do not grant premium access based only on a local boolean.
+- Verify purchases securely, preferably using a trusted backend or supported verification architecture.
+- Keep entitlement status synchronized.
+
+Do not charge users for tools that are advertised as free.
+
+# 11. SETTINGS AND PERSONALIZATION
+
+Include:
+- Light theme
+- Dark theme
+- System theme
+- Language selection
+- Default output folder preferences where supported
+- Clear recent history
+- Clear cache created by Quickora
+- Notification preferences
+- Privacy settings
+- App permissions information
+- Rate Quickora
+- Share Quickora
+- Contact Support
+- Terms and Conditions
+- Privacy Policy
+- About Quickora
+
+# 12. PRIVACY AND SECURITY
+
+Build privacy-first functionality.
+
+Requirements:
+- Ask permissions only when necessary.
+- Use Android Photo Picker and Storage Access Framework where suitable.
+- No hidden file access.
+- No hidden background uploads.
+- No unnecessary collection of personal information.
+- Clear temporary files safely.
+- Do not log document contents, passwords or sensitive user text.
+- Protect user data.
+- Add privacy disclosures for AI processing and third-party services.
+- Add account deletion flow.
+- Add a clear privacy policy and terms page.
+- Prepare information needed for Google Play Data Safety disclosures.
+
+# 13. PERFORMANCE AND RELIABILITY
+
+Quickora must work well on budget Android phones.
+
+Optimize:
+- App startup time.
+- Memory usage.
+- Image decoding.
+- PDF processing.
+- Background tasks.
+- Navigation.
+- Database operations.
+- Network calls.
+- AI requests.
+
+Requirements:
+- No unnecessary heavy animations.
+- No memory leaks.
+- No application-not-responding errors during file processing.
+- No crashes on large files without graceful recovery.
+- No unnecessary network requests.
+- Proper loading and empty states.
+- Retry options for recoverable errors.
+- Offline access to supported local tools.
+
+# 14. ADMIN AND REMOTE CONFIGURATION
+
+Prepare a secure remote configuration architecture.
+
+Allow authorized administrators to configure:
+- Tool availability.
+- Free usage limits.
+- Premium feature access.
+- AI credit limits.
+- Subscription product configuration.
+- App announcements.
+- Maintenance messages.
+- Minimum supported version.
+
+Do not create an unsecured public admin dashboard.
+
+Do not hardcode secret administrator credentials in the application.
+
+# 15. ANALYTICS AND APP GROWTH
+
+Prepare optional analytics with appropriate user consent and privacy disclosures.
+
+Track useful aggregate events:
+- App opened.
+- Tool opened.
+- Tool completed.
+- Tool failed.
+- Premium screen viewed.
+- Subscription purchased.
+- Rewarded ad completed.
+
+Do not collect actual user document contents or sensitive text.
+
+Create a structure that can support future:
+- App usage analytics.
+- Tool popularity analysis.
+- Retention analysis.
+- Crash reporting.
+- Feedback collection.
+
+# 16. TESTING AND QUALITY ASSURANCE
+
+Test the complete application.
+
+TEST:
+1. Splash and onboarding.
+2. Dashboard.
+3. Navigation.
+4. Search.
+5. All tool screens.
+6. PDF operations.
+7. Image operations.
+8. Calculators.
+9. File conversion.
+10. Storage assistant.
+11. QR scanner and generator.
+12. AI features.
+13. Guest mode.
+14. Google Sign-In.
+15. Firebase integration.
+16. AdMob test ads.
+17. Premium purchase flow.
+18. Restore purchases.
+19. Offline mode.
+20. Dark mode.
+21. Language switching.
+22. Large files.
+23. Low-memory devices.
+24. Permission denial.
+25. Network failure.
+26. Corrupted files.
+27. App restart and recovery.
+
+Create a QA report containing:
+- Feature name.
+- Test performed.
+- Pass/fail.
+- Known issue.
+- Resolution status.
+
+Do not mark a feature as complete until it has actually been tested.
+
+# 17. GOOGLE PLAY RELEASE PREPARATION
+
+Prepare the application for production release.
+
+Deliverables:
+- Complete Android project.
+- Working Kotlin source code.
+- App launcher icon.
+- Splash screen.
+- App name and branding.
+- Release build configuration.
+- Signed Android App Bundle (AAB) preparation.
+- Version code and version name.
+- Privacy Policy.
+- Terms and Conditions.
+- Play Store short description.
+- Play Store full description.
+- Screenshots.
+- Feature graphic.
+- App category and tags.
+- Data Safety information checklist.
+- Content rating preparation.
+- AdMob integration checklist.
+- Subscription product checklist.
+
+Do not claim the app is published until Google Play has approved and released it.
+
+# 18. DEVELOPMENT PHASES – STRICT EXECUTION PLAN
+
+Do not try to generate every module in one unverified step.
+
+Build in the following phases, and preserve all previously working code.
+
+PHASE 1 – FOUNDATION
+- Create native Android project.
+- Configure Kotlin and Jetpack Compose.
+- Create project architecture.
+- Generate Quickora branding and logo.
+- Build splash screen.
+- Build onboarding.
+- Build home dashboard.
+- Build bottom navigation.
+- Build search.
+- Build tool categories.
+- Build settings.
+- Build theme support.
+
+PHASE 2 – CORE OFFLINE TOOLS
+- Basic calculator.
+- Scientific calculator.
+- Age calculator.
+- Percentage calculator.
+- GST calculator.
+- EMI calculator.
+- Discount calculator.
+- Unit converter.
+- Text counter.
+- Word counter.
+- Stopwatch.
+- Timer.
+- Password generator.
+
+PHASE 3 – PDF AND DOCUMENT
+- PDF reader.
+- PDF merger.
+- PDF splitter.
+- PDF compressor.
+- Image to PDF.
+- PDF to image.
+- Page reorder.
+- Page rotate.
+- PDF text extraction.
+- Document scanner.
+- OCR.
+- Remaining PDF features.
+
+PHASE 4 – IMAGE TOOLS
+- Compressor.
+- Resizer.
+- Cropper.
+- Converter.
+- Rotator.
+- Resolution checker.
+- Passport photo resizer.
+- Watermark.
+- Batch processing.
+- AI image features.
+
+PHASE 5 – FILE AND DAILY UTILITIES
+- File inspector.
+- ZIP creator and extractor.
+- JSON formatter.
+- XML formatter.
+- Base64 tools.
+- QR generator.
+- QR scanner.
+- Barcode scanner.
+- Storage assistant.
+- File organizer.
+- Remaining utilities.
+
+PHASE 6 – AI FEATURES
+- AI summarizer.
+- AI translator.
+- AI writer.
+- AI grammar corrector.
+- AI document assistant.
+- AI study assistant.
+- Other optional AI features.
+
+PHASE 7 – FIREBASE AND ACCOUNTS
+- Firebase project connection.
+- Authentication.
+- Firestore.
+- App Check.
+- Favorites sync.
+- User profile.
+- Usage tracking.
+- AI credit tracking.
+- Security rules.
+
+PHASE 8 – MONETIZATION
+- AdMob.
+- Test ad units.
+- Quickora Pro.
+- Google Play Billing.
+- Purchase verification.
+- Restore purchases.
+- Premium entitlement handling.
+
+PHASE 9 – FINAL QA AND RELEASE
+- Full feature testing.
+- Performance optimization.
+- Bug fixing.
+- Security review.
+- Privacy review.
+- Release build.
+- AAB preparation.
+- Play Store submission preparation.
+
+After each phase:
+1. Run the project.
+2. Compile the app.
+3. Fix all build errors.
+4. Test the completed features.
+5. Confirm that existing features still work.
+6. Report what is complete and what remains.
+7. Wait for my approval before moving to the next major phase.
+
+# 19. IMPORTANT DEVELOPMENT RULES
+
+These instructions are mandatory:
+
+1. Do not create a web application. Build a native Android app.
+2. Do not use fake buttons or simulated tool results.
+3. Do not silently remove any listed feature.
+4. Do not replace a requested feature with an unrelated feature.
+5. Do not claim a feature is complete if it is only a placeholder.
+6. Do not break previously working modules when adding new ones.
+7. Do not generate the entire app as one unmaintainable source file.
+8. Keep code modular and maintainable.
+9. Use reliable and legally usable dependencies.
+10. Identify any external API, paid service, or credential required.
+11. Never hardcode private API keys.
+12. Never silently upload private user files.
+13. Keep core offline tools available without login.
+14. Make all buttons perform their stated actions.
+15. Test every feature before marking it complete.
+16. If a requested feature cannot be implemented reliably, explain the limitation and propose the closest safe alternative.
+17. Prioritize app stability over adding more features quickly.
+18. Preserve the Quickora brand consistently across all screens.
+19. Do not make unauthorized purchases, publish the app, or activate paid services without my explicit approval.
+20. Do not stop after generating the dashboard. Continue through the development phases with my approval.
+
+# 20. FIRST TASK – START BUILDING QUICKORA
+
+Begin with PHASE 1 only.
+
+First:
+- Confirm that the project is a native Android project.
+- Set up the architecture.
+- Generate the original Quickora logo.
+- Create the color and typography system.
+- Build a professional splash screen.
+- Build onboarding.
+- Build a polished, functional dashboard.
+- Create all main navigation destinations.
+- Add the complete category structure.
+- Add all planned tools to their correct categories, even if their processing modules will be developed in later phases.
+- Clearly label tools that are not yet implemented so they cannot be mistaken for working features.
+
+Then compile and test Phase 1.
+
+At the end, provide:
+- Project structure.
+- Files created.
+- Features completed.
+- Features pending.
+- Build and test results.
+- Any dependency or configuration requirements.
+
+Do not proceed to Phase 2 until I approve Phase 1.
+
+**FINAL PRODUCT GOAL:**
+
+Create QUICKORA as a polished, reliable, fast, privacy-conscious, globally usable All-in-One Android Utility App that provides genuinely useful daily tools and earns revenue through respectful AdMob advertising and optional Quickora Pro subscriptions.

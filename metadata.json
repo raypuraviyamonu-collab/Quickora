@@ -1,0 +1,6 @@
+{
+  "name": "Quickora",
+  "description": "Everyday Tools. One Quick App. All-in-one Android utility suite for PDF, image, calculator, file, daily utility, and AI productivity tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

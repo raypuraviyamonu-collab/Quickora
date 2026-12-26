@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Quickora</string>
+    <string name="app_tagline">Everyday Tools. One Quick App.</string>
+    <string name="app_version">Version 1.0.0 (Phase 1 Foundation)</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_quickora_logo">Quickora logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search tools</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_favorite_add">Add to favorites</string>
+    <string name="cd_favorite_remove">Remove from favorites</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_delete_entry">Delete history entry</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_all_tools">All Tools</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Onboarding -->
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="onboarding_title_1">Everyday Tools, One Quick App</string>
+    <string name="onboarding_body_1">PDF utilities, image converters, smart calculators, file helpers, daily utilities, and AI assistants organized in one clean hub.</string>
+    <string name="onboarding_title_2">Fast, Local &amp; Privacy First</string>
+    <string name="onboarding_body_2">Core tools run offline on your device without forcing sign-in. Your files stay private and are never uploaded without your consent.</string>
+    <string name="onboarding_title_3">Built for Speed &amp; Growth</string>
+    <string name="onboarding_body_3">Save favorite tools, switch themes or languages, and unlock optional Quickora Pro features as new phases roll out.</string>
+
+    <!-- Home Dashboard -->
+    <string name="search_placeholder">Search any tool…</string>
+    <string name="section_frequently_used">Frequently Used</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_favorites">Your Favorites</string>
+    <string name="section_recent">Recent Activity</string>
+    <string name="action_see_all">See all</string>
+    <string name="premium_banner_title">Quickora Pro</string>
+    <string name="premium_banner_subtitle">Ad-free, higher AI limits &amp; batch workflows</string>
+    <string name="premium_banner_cta">Explore</string>
+
+    <string name="status_pro_tag">PRO</string>
+
+    <!-- Search -->
+    <string name="search_empty_title">No matching tools found</string>
+    <string name="search_empty_body">Try searching by category or simpler keywords like PDF, GST, resize, QR, or AI.</string>
+    <string name="search_filter_all">All</string>
+
+    <!-- Favorites -->
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_body">Tap the bookmark heart on any tool card to pin it here for quick access.</string>
+    <string name="favorites_sync_note">Saved locally on this device. Cloud sync arrives with Firebase in Phase 7.</string>
+
+    <!-- History -->
+    <string name="history_empty_title">No recent activity</string>
+    <string name="history_empty_body">Tools you open appear here with date and status. Quickora never stores sensitive document contents.</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="dialog_clear_history_title">Clear activity history?</string>
+    <string name="dialog_clear_history_body">This removes all local recent tool entries from Quickora on this device.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+
+    <!-- Profile & Auth -->
+    <string name="profile_guest_title">Guest Mode</string>
+    <string name="profile_guest_subtitle">Offline tools stay free without an account</string>
+    <string name="profile_sign_in_title">Account &amp; Cloud Sync</string>
+    <string name="profile_sign_in_subtitle">Google Sign-In, Firebase favorites sync, and AI credit tracking are scheduled for Phase 7.</string>
+    <string name="profile_credits_label">AI Credits</string>
+    <string name="profile_plan_label">Current Plan</string>
+    <string name="profile_plan_free">Free</string>
+    <string name="profile_settings_item">Settings</string>
+    <string name="profile_language_item">Language</string>
+    <string name="profile_premium_item">Quickora Pro</string>
+    <string name="profile_help_item">Help &amp; Feedback</string>
+    <string name="profile_privacy_item">Privacy Policy</string>
+    <string name="profile_terms_item">Terms &amp; Conditions</string>
+    <string name="profile_about_item">About Quickora</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_preferences">Preferences</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_output_folder">Default Output Folder</string>
+    <string name="settings_output_folder_value">Documents/Quickora (SAF on demand)</string>
+    <string name="settings_notifications">Tool Completion Notifications</string>
+    <string name="settings_privacy_section">Privacy &amp; Data</string>
+    <string name="settings_clear_history">Clear Recent History</string>
+    <string name="settings_clear_cache">Clear Quickora Temp Cache</string>
+    <string name="settings_permissions_info">App Permissions Info</string>
+    <string name="settings_support_section">Support &amp; Legal</string>
+    <string name="settings_rate">Rate Quickora</string>
+    <string name="settings_share">Share Quickora</string>
+    <string name="settings_contact">Contact Support</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_terms">Terms and Conditions</string>
+    <string name="settings_about">About Quickora</string>
+
+    <!-- Languages -->
+    <string name="language_title">Language</string>
+    <string name="language_note">Language preference is saved locally on this device. Full translated string resources will be expanded across upcoming phases.</string>
+
+    <!-- Premium -->
+    <string name="premium_title">Quickora Pro</string>
+    <string name="premium_monthly_title">Monthly Plan</string>
+    <string name="premium_monthly_price">₹99 / month</string>
+    <string name="premium_annual_title">Annual Plan</string>
+    <string name="premium_annual_price">₹699 / year</string>
+    <string name="premium_annual_badge">Save 41%</string>
+    <string name="premium_billing_notice">Proposed evaluation pricing only. Google Play Billing purchase verification and restore flows will be connected in Phase 8. No charge is made here.</string>
+    <string name="premium_phase_label">Billing Scheduled for Phase 8</string>
+
+    <!-- Tool Detail -->
+    <string name="tool_detail_overview">What this tool will do</string>
+    <string name="tool_detail_capabilities">Planned capabilities</string>
+    <string name="tool_detail_privacy">Privacy &amp; Processing</string>
+    <string name="tool_detail_favorite_add">Save to Favorites</string>
+    <string name="tool_detail_favorite_saved">Saved in Favorites</string>
+</resources>
